@@ -1,0 +1,5 @@
+{
+  "name": "NutriLink - Elementary Lunch Manager",
+  "description": "A comprehensive system for managing elementary school nutritional lunch programs, including student data integration, survey management, fee calculation with subsidy logic, and report generation.",
+  "requestFramePermissions": []
+}
